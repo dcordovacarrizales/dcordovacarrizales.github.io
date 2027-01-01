@@ -1,6 +1,6 @@
 # denisse.cc
 
-My personal website, built with Jekyll and hosted on GitHub Pages. GitHub rebuilds it automatically about a minute after every commit.
+My personal website built with Jekyll and hosted on GitHub Pages. GitHub rebuilds it automatically about a minute after every commit.
 
 ## Where to change things
 
@@ -18,7 +18,7 @@ My personal website, built with Jekyll and hosted on GitHub Pages. GitHub rebuil
 | Work page (Policy, Patents, Invited talks, Publications) | `work/index.html` |
 | Blog landing page | `blog/index.html` |
 | What a single post looks like | `_layouts/post.html` |
-| Blog posts | `_posts/` (see `HOW-TO-POST.md`) |
+
 
 ## Important
 
