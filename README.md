@@ -1,6 +1,6 @@
 # denisse.cc
 
-My personal website built with Jekyll and hosted on GitHub Pages. GitHub rebuilds it automatically about a minute after every commit.
+My personal website built with Jekyll and hosted on GitHub Pages 
 
 ## Where to change things
 
@@ -20,6 +20,4 @@ My personal website built with Jekyll and hosted on GitHub Pages. GitHub rebuild
 | What a single post looks like | `_layouts/post.html` |
 
 
-## Important
 
-Keep the `CNAME` file in the repo. It holds `denisse.cc`, and deleting it disconnects your domain.
