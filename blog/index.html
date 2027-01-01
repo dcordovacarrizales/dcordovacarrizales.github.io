@@ -1,0 +1,33 @@
+---
+layout: default
+title: Blog
+nav: blog
+---
+<section class="page-intro">
+  <h1>Blog</h1>
+  <p>Notes on my reflections and what I get up to.</p>
+  <img class="critter critter-right" src="{{ '/assets/img/critters/fish.svg' | relative_url }}" alt="">
+</section>
+
+<section class="row last">
+  <div class="label"><h2>All posts</h2><div class="label-es">Todos</div></div>
+  <div>
+    {% assign current_year = "" %}
+    {% for post in site.posts %}
+      {% assign year = post.date | date: "%Y" %}
+      {% if year != current_year %}
+        <div class="year-head">{{ year }}</div>
+        {% assign current_year = year %}
+      {% endif %}
+      <a class="post-row" href="{{ post.url | relative_url }}">
+        <div>
+          <h3>{{ post.title }}</h3>
+          <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncatewords: 28 }}{% endif %}</p>
+        </div>
+        <span class="date">{{ post.date | date: "%b %-d" }}</span>
+      </a>
+    {% endfor %}
+  </div>
+  <img class="critter critter-left" src="{{ '/assets/img/critters/rabbit.svg' | relative_url }}" alt="">
+  <img class="critter critter-right low extra" src="{{ '/assets/img/critters/bird.svg' | relative_url }}" alt="">
+</section>

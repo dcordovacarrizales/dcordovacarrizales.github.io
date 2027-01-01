@@ -1,0 +1,9 @@
+<footer class="site-footer">
+  <div class="footer-links">
+    {% if site.email != "" %}<a href="mailto:{{ site.email }}">Email</a>{% endif %}
+    {% if site.links.scholar != "" %}<a href="{{ site.links.scholar }}">Scholar</a>{% endif %}
+    {% if site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}">LinkedIn</a>{% endif %}
+
+  </div>
+  <span class="signoff">{{ site.signoff }}</span>
+</footer>

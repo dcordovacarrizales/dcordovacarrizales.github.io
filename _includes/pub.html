@@ -1,0 +1,10 @@
+{% assign me = '<strong>' | append: site.author_name | append: '</strong>' %}
+{% assign link = "" %}
+{% if pub.url and pub.url != "" %}{% assign link = pub.url %}{% elsif pub.doi and pub.doi != "" %}{% assign link = "https://doi.org/" | append: pub.doi %}{% endif %}
+<div class="pub{% if pubnum %} numbered{% endif %}">
+  {% if pubnum %}<span class="pub-num">{{ pubnum }}.</span><div>{% endif %}
+  <div class="pub-venue">{% if pub.journal and pub.journal != "" %}{{ pub.journal }}{% endif %}{% if pub.status and pub.status != "" %}{% if pub.journal and pub.journal != "" %} · {% endif %}<span class="status">{{ pub.status }}</span>{% endif %}{% if pub.year and pub.year != "" %} · {{ pub.year }}{% endif %}</div>
+  <div class="pub-title">{% if link != "" %}<a href="{{ link }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
+  <div class="pub-authors">{{ pub.authors | replace: site.author_name, me }}</div>
+  {% if pubnum %}</div>{% endif %}
+</div>

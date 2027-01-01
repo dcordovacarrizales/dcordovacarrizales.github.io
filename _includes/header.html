@@ -1,0 +1,8 @@
+<header class="site-header">
+  <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav class="site-nav">
+    <a href="{{ '/#about' | relative_url }}">About</a>
+    <a href="{{ '/work/' | relative_url }}"{% if page.nav == 'work' %} class="active"{% endif %}>Work</a>
+    <a href="{{ '/blog/' | relative_url }}"{% if page.nav == 'blog' %} class="active"{% endif %}>Blog</a>
+  </nav>
+</header>

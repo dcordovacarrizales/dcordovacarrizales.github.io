@@ -1,0 +1,64 @@
+---
+layout: default
+---
+<!-- =============== ABOUT =============== -->
+<section class="row" id="about">
+  <div class="label">
+    <h2>About</h2>
+    <div class="label-es">Sobre mí</div>
+    <img class="portrait" src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Denisse Córdova Carrizales">
+    <img class="critter under-portrait extra" src="{{ '/assets/img/critters/sun.svg' | relative_url }}" alt="">
+  </div>
+  <div>
+    <p>Currently, I'm a PhD candidate in <a href="https://web.mit.edu/nse/">MIT's Nuclear Science and Engineering Department</a>, in the Quantum Measurement Group led by Professor Mingda Li. I design, synthesize, and measure quantum materials through the synergistic lenses of experiment, theory, and artificial intelligence. I'm particularly interested in commercializing next-generation (quantum?) energy technologies. </p>
+    <p>Before MIT, I studied physics at Harvard, where I made transparent superconductors in the Mundy Group. I've also done research at the Princeton Plasma Physics Laboratory, Commonwealth Fusion Systems, VEIR, and the Etscorn Observatory.</p>
+    <p>Beyond the lab, I'm interested in science communication, entrepreneurship, nuclear nonproliferation, and energy justice.</p>
+    <p>My primary pastime is reading, and I enjoy contemporary Mexican literature, political and organizational theory, and fantasy.  My current book recommendations are <em>Perras de reserva</em> de Dahlia de la Cerda, <em>Revolutionary power: an activist's guide to the energy transition</em> by Shalanda Baker, and <em>How democracies die</em> by Steven Levitsky and Daniel Ziblatt.</p>
+  </div>
+  <img class="critter about-line" src="{{ '/assets/img/critters/hummingbird.svg' | relative_url }}" alt="">
+</section>
+
+<!-- =============== WORK =============== -->
+<section class="row" id="work">
+  <div class="label">
+    <h2>Work</h2>
+    <div class="label-es">Trabajo</div>
+  </div>
+  <div class="cols">
+    <div>
+      <h3 class="mini">Selected research</h3>
+      {% for pub in site.data.publications %}{% if pub.selected %}{% include pub.html %}{% endif %}{% endfor %}
+    </div>
+    <div>
+      <h3 class="mini">CV highlights</h3>
+      <ul class="timeline">
+        {% for item in site.data.cv.highlights %}
+        <li><span class="year">{{ item.year }}</span><span>{{ item.title }}</span></li>
+        {% endfor %}
+      </ul>
+      <a class="button" href="{{ '/work/' | relative_url }}">See all work →</a>
+    </div>
+  </div>
+  <img class="critter critter-left" src="{{ '/assets/img/critters/bird.svg' | relative_url }}" alt="">
+</section>
+
+<!-- =============== BLOG =============== -->
+<section class="row last" id="blog">
+  <div class="label">
+    <h2>Blog</h2>
+    <div class="label-es">Blog</div>
+  </div>
+  <div>
+    <div class="list-head"><a class="all-link" href="{{ '/blog/' | relative_url }}">All posts →</a></div>
+    {% for post in site.posts limit:3 %}
+    <a class="post-row" href="{{ post.url | relative_url }}">
+      <div>
+        <h3>{{ post.title }}</h3>
+        <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncatewords: 24 }}{% endif %}</p>
+      </div>
+      <span class="date">{{ post.date | date: "%b %Y" }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  <img class="critter critter-right low" src="{{ '/assets/img/critters/turtle.svg' | relative_url }}" alt="">
+</section>

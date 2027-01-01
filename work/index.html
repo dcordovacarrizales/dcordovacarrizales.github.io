@@ -1,0 +1,49 @@
+---
+layout: default
+title: Work
+nav: work
+---
+<section class="page-intro">
+  <h1>Work <span class="title-es">Trabajo</span></h1>
+  <p>Policy work, patents, invited talks, and research publications.</p>
+  <img class="critter critter-right" src="{{ '/assets/img/critters/sun.svg' | relative_url }}" alt="">
+</section>
+
+<section class="row">
+  <div class="label"><h2>Policy </h2><div class="label-es">Política </div></div>
+  <div>
+    {% for pub in site.data.policy %}{% include pub.html %}{% endfor %}
+  </div>
+</section>
+
+<section class="row">
+  <div class="label"><h2>Patents</h2><div class="label-es">Patentes</div></div>
+  <div>
+    <p>I have two patents pending approval.</p>
+  </div>
+  <img class="critter critter-left" src="{{ '/assets/img/critters/turtle.svg' | relative_url }}" alt="">
+</section>
+
+<section class="row">
+  <div class="label"><h2>Invited talks</h2><div class="label-es">Charlas invitadas</div></div>
+  <div>
+    {% for t in site.data.talks %}
+    <div class="pub">
+      <div class="pub-venue">{{ t.date }}</div>
+      <div class="pub-title">{% if t.url and t.url != "" %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</div>
+      <div class="pub-authors">{{ t.event }}</div>
+    </div>
+    {% endfor %}
+  </div>
+  <img class="critter critter-right" src="{{ '/assets/img/critters/bird.svg' | relative_url }}" alt="">
+</section>
+
+<section class="row last">
+  <div class="label"><h2>Publications</h2><div class="label-es">Publicaciones</div><div class="label-count">{{ site.data.publications | size }} papers</div></div>
+  <div>
+    {% for pub in site.data.publications %}{% assign pubnum = forloop.rindex %}{% include pub.html %}{% endfor %}{% assign pubnum = nil %}
+    <p class="footnote">† Equal contribution. Titles with links open the published article or preprint.</p>
+  </div>
+  <img class="critter critter-right" src="{{ '/assets/img/critters/fish.svg' | relative_url }}" alt="">
+  <img class="critter critter-left lower extra" src="{{ '/assets/img/critters/lizard.svg' | relative_url }}" alt="">
+</section>

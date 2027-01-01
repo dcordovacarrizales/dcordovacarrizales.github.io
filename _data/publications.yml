@@ -1,0 +1,114 @@
+# =========================================================
+#  PUBLICATIONS — in the order you want them shown.
+#
+#  title:    paper title (HTML like <sub>2</sub> works)
+#  authors:  author list (your name is bolded automatically;
+#            † = equal contribution)
+#  journal:  journal name ("" if none yet)
+#  status:   "Submitted", "In review", "In preparation"...
+#            (leave "" once it's published)
+#  year:     year ("" if none)
+#  url:      link for the title (arXiv, DOI, journal page)
+#  selected: true → also shows on the homepage (keep ~3)
+# =========================================================
+
+- title: "Agentic inverse design of spatially programmed materials"
+  authors: "D. Córdova Carrizales†, A. Chotrattanapituk†, et al."
+  journal: ""
+  status: "Submitted"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.03795"
+  selected: true
+
+- title: "Quasicrystals are functionally graded materials"
+  authors: "M. Landry, D. Bollettieri, A. Sadam, D. Córdova Carrizales, et al."
+  journal: ""
+  status: "Submitted"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.05478"
+
+- title: "Are quantum materials economically and environmentally sustainable?"
+  authors: "A. Boonkird, M. Cheng, A. Chotrattanapituk, D. Córdova Carrizales, et al."
+  journal: "Materials Today"
+  status: ""
+  year: 2025
+  url: "https://www.sciencedirect.com/science/article/abs/pii/S1369702125004079"
+
+- title: "AI-driven defect engineering for advanced thermoelectric materials"
+  authors: "C. Fu, M. Cheng, N. T. Hung, E. Rha, Z. Chen, R. Okabe, D. Córdova Carrizales, et al."
+  journal: "Advanced Materials"
+  status: ""
+  year: 2025
+  url: "https://doi.org/10.1002/adma.202505642"
+
+- title: "Spatiotemporal mapping of anisotropic thermal transport in GaN thin films via ultrafast X-ray diffraction"
+  authors: "T. Nguyen, C. Fu, M. Cheng, B. Li, T. E. Espedal, Z. Chen, K. Qiao, K. Neeraj, A. Chotrattanapituk, D. Córdova Carrizales, et al."
+  journal: "Nature Communications"
+  status: ""
+  year: 2026
+  url: "https://doi.org/10.1038/s41467-026-75414-w"
+
+- title: "Tuning chiral anomaly signature in a Dirac semimetal via fast-ion implantation"
+  authors: "M. Mandal†, E. Rha†, A. Chotrattanapituk†, D. Córdova Carrizales†, et al."
+  journal: "Nano Letters"
+  status: ""
+  year: 2025
+  url: "https://doi.org/10.1021/acs.nanolett.5c03841"
+
+- title: "Structural constraint integration in a generative model for the discovery of quantum materials"
+  authors: "R. Okabe, M. Cheng, A. Chotrattanapituk, M. Mandal, K. Mak, D. Córdova Carrizales, et al."
+  journal: "Nature Materials"
+  status: ""
+  year: 2025
+  url: "https://www.nature.com/articles/s41563-025-02355-y"
+  selected: true
+
+- title: "Large language model-guided prediction toward quantum materials synthesis"
+  authors: "R. Okabe, Z. West, A. Chotrattanapituk, M. Cheng, D. Córdova Carrizales, et al."
+  journal: ""
+  status: "In revision"
+  year: 2025
+  url: "https://arxiv.org/abs/2410.20976"
+
+- title: "Quantum theory of X-ray photon correlation spectroscopy"
+  authors: "P. Siriviboon, C. L. Fu, M. Landry, R. Okabe, D. Córdova Carrizales, et al."
+  journal: ""
+  status: "Submitted"
+  year: 2024
+  url: "https://arxiv.org/abs/2412.03635"
+
+- title: "Transparent superconductivity in lithium-intercalated sputtered indium tin oxide thin films"
+  authors: "D. Córdova Carrizales, et al."
+  journal: "Physical Review Materials"
+  status: ""
+  year: 2024
+  url: "https://journals.aps.org/prmaterials/abstract/10.1103/PhysRevMaterials.8.124803"
+  selected: true
+
+- title: "Antiferromagnetic metal phase in an electron-doped rare-earth nickelate"
+  authors: "Q. Song, S. Doyle, G. A. Pan, I. El Baggari, D. Ferenc Segedin, D. Córdova Carrizales, et al."
+  journal: "Nature Physics"
+  status: ""
+  year: 2023
+  url: "https://doi.org/10.1038/s41567-022-01907-2"
+
+- title: "Synthesis and electronic properties of Nd<sub>n+1</sub>Ni<sub>n</sub>O<sub>3n+1</sub> Ruddlesden-Popper nickelate thin films"
+  authors: "G. A. Pan, Q. Song, D. Ferenc Segedin, M.-C. Jung, H. El-Sherif, E. E. Fleck, B. H. Goodge, S. Doyle, D. Córdova Carrizales, et al."
+  journal: "Physical Review Materials"
+  status: ""
+  year: 2022
+  url: "https://journals.aps.org/prmaterials/abstract/10.1103/PhysRevMaterials.6.055003"
+
+- title: "Superconductivity in a quintuple-layer square-planar nickelate"
+  authors: "G. A. Pan, D. Ferenc Segedin, H. LaBollita, Q. Song, E. M. Nica, B. H. Goodge, A. T. Pierce, S. Doyle, S. Novakov, D. Córdova Carrizales, et al."
+  journal: "Nature Materials"
+  status: ""
+  year: 2021
+  url: "https://www.nature.com/articles/s41563-021-01142-9"
+
+- title: "New observations of near-Earth asteroid 2002 TX68"
+  authors: "D. Córdova Carrizales, A. Lessing, A. Yu, A. Rengstorf"
+  journal: "Minor Planet Center (M.P.S. 818969, M.P.C. 105577)"
+  status: ""
+  year: 2017
+  url: "https://www.minorplanetcenter.net/iau/ECS/MPCArchive/2017/MPC_20171005.pdf"
